@@ -10,7 +10,7 @@ tags:
   - cpp
   - embedded-systems
 image:
-  path: /assets/posts/november-2026-smart-restaurant-cover.webp
+  path: /assets/posts/november-2026-smart-restaurant-cover.png
   alt: "November 2026 engineering cover featuring a smart restaurant dashboard, pizza restaurant, DSA, and hardware engineering themes"
 ---
 
