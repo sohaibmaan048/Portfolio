@@ -3,6 +3,9 @@ title: "Starting a New Chapter in Computer Engineering"
 date: 2026-09-30
 categories: [Computer Engineering, Learning Journey]
 tags: [Computer Engineering, C++, Python, Machine Learning, Random Forest, FastAPI, MySQL, Software Development, University Life]
+image:
+  path: /assets/posts/september-2026-computer-engineering-cover.jpg
+  alt: "Computer engineering themed cover showing programming, technology, and artificial intelligence"
 ---
 
 # Starting a New Chapter in Computer Engineering 🎓💻
