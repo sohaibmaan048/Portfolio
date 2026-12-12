@@ -9,6 +9,9 @@ tags:
   - wireshark 🦈
   - dsa 🧩
   - circuit-analysis ⚡
+image:
+  path: /assets/posts/october-2026-computer-networks-dsa-circuit-design-cover.webp
+  alt: "October 2026 engineering exploration covering computer networks, DSA project ideas, and circuit design"
 ---
 
 October 📅 was a month of exploring how core Computer Engineering 💻 concepts connect with practical problems. I spent time investigating DNS 🌐 behaviour in Computer Networks, considering ideas for a Data Structures and Algorithms 🧩 project, and exploring possible hardware projects ⚡ for Linear Circuit Analysis.
