@@ -1,6 +1,6 @@
 ---
 title: "December 2026: Building NEXUS V1.0 and Strengthening DSA Foundations 🤖🧠"
-date: 2026-12-20 09:00:00 +0500
+date: 2026-12-20 00:00:00 +0500
 categories:
   - Engineering
 tags:
