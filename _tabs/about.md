@@ -13,8 +13,8 @@ order: 1
       <p class="hero-subtitle">Exploring the Intersection of AI and Engineering</p>
       <p class="hero-role">Computer Engineering Student • Developer • Innovator</p>
       <div class="hero-actions">
-        <a class="action-primary" href="/tabs/projects/stroke-prediction/">View My Work <span>→</span></a>
-        <a class="action-secondary" href="/tabs/contact/">Contact Me <span>✉</span></a>
+        <a class="action-primary" href="{{ '/projects/' | relative_url }}">View My Work <span>→</span></a>
+        <a class="action-secondary" href="{{ '/contact/' | relative_url }}">Contact Me <span>✉</span></a>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
