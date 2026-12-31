@@ -15,9 +15,6 @@ order: 1
     <h2>Computer Engineering Student</h2>
     <p class="about-intro">I'm a Computer Engineering student at UET Lahore, Faisalabad Campus, interested in artificial intelligence, machine learning, software development, and problem solving.</p>
     <p class="about-detail">I enjoy building practical projects, learning how intelligent systems work, and connecting software with real engineering problems. My current focus includes Data Structures and Algorithms, machine learning, backend development, and modern computing technologies.</p>
-    <div class="about-skills" aria-label="Areas of interest">
-      <span>C++</span><span>Python</span><span>Machine Learning</span><span>FastAPI</span><span>MySQL</span><span>Data Structures</span>
-    </div>
     <a class="about-contact-link" href="{{ '/contact/' | relative_url }}">Let's Connect <i class="fas fa-arrow-right"></i></a>
   </div>
 </section>
@@ -35,8 +32,6 @@ order: 1
 .about-profile-copy h2{font-size:1.2rem;font-weight:550;color:#c5d9ee;margin:0 0 22px}
 .about-intro{font-size:1.02rem;line-height:1.75;color:#e3efff;margin-bottom:12px}
 .about-detail{font-size:.92rem;line-height:1.75;color:#a9bfd6;margin-bottom:20px}
-.about-skills{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 25px}
-.about-skills span{padding:7px 12px;border:1px solid rgba(50,145,240,.28);border-radius:20px;background:rgba(20,91,160,.17);color:#cceaff;font-size:.76rem;font-weight:650}
 .about-contact-link{display:inline-flex;align-items:center;gap:10px;padding:11px 17px;border-radius:24px;background:linear-gradient(100deg,#1687f5,#06b6d4);color:white!important;text-decoration:none;font-size:.83rem;font-weight:700;box-shadow:0 5px 20px rgba(0,132,255,.2);transition:transform .2s,box-shadow .2s}
 .about-contact-link:hover{transform:translateY(-3px);box-shadow:0 9px 24px rgba(0,132,255,.3)}
 @media(max-width:700px){.about-profile-card{grid-template-columns:1fr;gap:8px;padding:20px}.about-portrait-wrap{min-height:250px;max-height:300px}.about-portrait{max-height:300px;width:min(78%,270px)}.about-profile-copy h1{margin-top:15px;font-size:2.35rem}}
