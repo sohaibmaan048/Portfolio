@@ -64,6 +64,14 @@ order: 1
   <div class="timeline-item">
     <div class="timeline-dot"></div>
     <div class="timeline-content">
+      <h3 class="milestone-title">Networking 🌐</h3>
+      <p class="milestone-date">SEP 2026 - JAN 2027</p>
+      <p>Exploring networking concepts and communication systems through Cisco technologies and practical lab work.\nDeveloping an understanding of network architecture and data communication.</p>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
       <h3 class="milestone-title">C# (.NET Framework) 🌐</h3>
       <p class="milestone-date">FEB 2026 - JUNE 2026</p>
       <p>Integrating ML models into functional web and desktop environments using <strong>.NET and C#</strong>.</p>
