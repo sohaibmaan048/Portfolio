@@ -7,7 +7,7 @@ order: 1
 
 <div class="about-header">
   <h1 class="display-title"><span class="typewriter">Sohaib Maan</span></h1>
-  <p class="hero-subtitle">Machine Learning Enthusiast & Developer</p>
+  <p class="hero-subtitle">Exploring the Intersection of AI and Engineering</p>
   <blockquote class="mission-statement">
     "Dedicated to turning raw data into intelligent insights and building predictive models for real-world impact."
   </blockquote>
