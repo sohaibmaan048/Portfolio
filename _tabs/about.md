@@ -7,7 +7,7 @@ order: 1
 
 <section class="about-profile-card">
   <div class="about-portrait-wrap">
-    <img class="about-portrait" src="{{ '/assets/img/profile-cutout.webp' | relative_url }}" alt="Portrait of Sohaib Mehmood">
+    <img class="about-portrait" src="{{ '/assets/img/profile-cutout.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ '/assets/img/sohaib.jpg' | relative_url }}';" alt="Portrait of Sohaib Mehmood" width="320" height="440">
   </div>
   <div class="about-profile-copy">
     <span class="about-kicker"><i class="fas fa-user"></i> ABOUT ME</span>
@@ -24,7 +24,7 @@ order: 1
 .about-profile-card:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(0,115,255,.07),transparent 72%);pointer-events:none}
 .about-portrait-wrap{display:flex;align-items:end;justify-content:center;min-height:350px;position:relative}
 .about-portrait-wrap:before{content:"";position:absolute;width:85%;height:75%;bottom:2%;border-radius:50%;background:rgba(0,119,255,.23);filter:blur(42px)}
-.about-portrait{position:relative;z-index:1;display:block;width:min(100%,320px);max-height:440px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 12px rgba(0,140,255,.32))}
+.about-portrait{position:relative;z-index:1;display:block;width:min(100%,320px);height:auto;max-height:440px;min-height:260px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 12px rgba(0,140,255,.32))}
 .about-profile-copy{position:relative;z-index:1;color:#edf7ff}
 .about-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid rgba(0,145,255,.7);border-radius:24px;color:#66c7ff;font-size:.76rem;font-weight:750;letter-spacing:1.2px}
 .about-profile-copy h1{font-size:clamp(2.2rem,4.4vw,3.55rem);font-weight:850;letter-spacing:-1.8px;line-height:1.12;margin:20px 0 8px;color:#f4f8ff}
