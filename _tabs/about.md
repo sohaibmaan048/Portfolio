@@ -48,6 +48,11 @@ order: 1
     <span>JavaScript</span>
     <small>(ES6)</small>
   </div>
+  <div class="skill-item react">
+    <i class="devicon-react-original"></i>
+    <span>React</span>
+    <small>(Frontend Development)</small>
+  </div>
 </div>
 
 ## 🚀 The Journey So Far
