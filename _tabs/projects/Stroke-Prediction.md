@@ -160,6 +160,16 @@ order: 2
   .btn-github:hover {
     background: #2f363d;
   }
+
+/* Preserve the original Projects card dimensions */
+.project-card {
+  box-sizing: border-box;
+  width: 100%;
+}
+.project-card .project-inner {
+  box-sizing: border-box;
+  padding: 24px;
+}
 </style>
 <!-- ================= STROKE PREDICTION PROJECT ================= -->
 <div class="project-card">
