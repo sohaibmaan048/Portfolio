@@ -6,19 +6,6 @@ order: 1
 ---
 
 <main class="portfolio-dashboard">
-  <header class="dashboard-nav">
-    <a class="brand-mark" href="/" aria-label="Home">&lt;/&gt;</a>
-    <nav aria-label="Portfolio navigation">
-      <a href="/">Home</a>
-      <a href="/_tabs/about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#journey">Journey</a>
-      <a href="/#projects">Projects</a>
-      <a href="/_tabs/contact">Contact</a>
-    </nav>
-    <a class="theme-mark" href="#" aria-label="Theme">☾</a>
-  </header>
-
   <section class="dashboard-hero">
     <div class="hero-copy">
       <p class="hero-greeting">Hi, I'm</p>
@@ -95,12 +82,6 @@ order: 1
 
 <style>
 .portfolio-dashboard{--bg:#061326;--panel:#071a2f;--line:rgba(56,189,248,.38);--blue:#3b82f6;--cyan:#06b6d4;--text:#edf7ff;--muted:#a9bdd3;color:var(--text);background:radial-gradient(ellipse at 83% 20%,rgba(0,112,255,.16),transparent 34%),linear-gradient(135deg,#061326,#071a2f 62%,#061326);border:1px solid rgba(59,130,246,.35);border-radius:23px;padding:clamp(16px,2.5vw,30px);margin:0 -12px 30px;box-shadow:0 20px 60px rgba(0,0,0,.28);overflow:hidden}
-.dashboard-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 4px 20px;border-bottom:1px solid rgba(56,189,248,.12)}
-.brand-mark{font-size:1.8rem;font-weight:800;color:#eaf7ff;text-decoration:none;letter-spacing:-2px}
-.dashboard-nav nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,27px);flex-wrap:wrap}
-.dashboard-nav nav a{font-size:.78rem;color:#d4e5f8;text-decoration:none;transition:color .2s}
-.dashboard-nav nav a:hover{color:#38bdf8}
-.theme-mark{border:1px solid var(--line);border-radius:9px;padding:7px 11px;color:#b9eaff;text-decoration:none}
 .dashboard-hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:270px;padding:35px 12px 28px;position:relative}
 .hero-copy{position:relative;z-index:2}
 .hero-greeting{font-size:1.15rem;color:#e8f4ff;margin:0 0 2px}
@@ -145,8 +126,8 @@ order: 1
 .timeline-content strong{color:#e1f2ff}
 .timeline-item.reveal-on-scroll{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
 .timeline-item.reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
-@media(max-width:760px){.dashboard-nav{flex-wrap:wrap}.dashboard-nav nav{order:3;width:100%;justify-content:flex-start;gap:15px}.dashboard-hero{grid-template-columns:1fr;padding:25px 5px 15px}.hero-art{height:175px;grid-row:1}.tech-icons{grid-template-columns:repeat(6,minmax(0,1fr))}.section-heading{align-items:flex-start}}
-@media(max-width:480px){.portfolio-dashboard{padding:13px;margin:0 -9px 22px;border-radius:15px}.display-title{font-size:2.15rem}.hero-art{height:150px}.laptop{transform:scale(.8) rotate(-8deg)}.dashboard-nav nav a{font-size:.72rem}.tech-icons{gap:6px}.tech-icons span{height:42px;font-size:1.4rem}.timeline{padding-left:22px}.timeline-dot{left:-29px}.timeline-content{padding:14px}}
+@media(max-width:760px){.dashboard-hero{grid-template-columns:1fr;padding:25px 5px 15px}.hero-art{height:175px;grid-row:1}.tech-icons{grid-template-columns:repeat(6,minmax(0,1fr))}.section-heading{align-items:flex-start}}
+@media(max-width:480px){.portfolio-dashboard{padding:13px;margin:0 -9px 22px;border-radius:15px}.display-title{font-size:2.15rem}.hero-art{height:150px}.laptop{transform:scale(.8) rotate(-8deg)}.tech-icons{gap:6px}.tech-icons span{height:42px;font-size:1.4rem}.timeline{padding-left:22px}.timeline-dot{left:-29px}.timeline-content{padding:14px}}
 @media(prefers-reduced-motion:reduce){.timeline-item.reveal-on-scroll{opacity:1;transform:none;transition:none}.action-primary,.action-secondary,.tech-icons span,.timeline-content{transition:none}}
 </style>
 
