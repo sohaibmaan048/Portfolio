@@ -52,8 +52,7 @@ order: 1
       <span title="HTML5"><i class="devicon-html5-plain"></i></span>
       <span title="CSS3"><i class="devicon-css3-plain"></i></span>
       <span title="Git"><i class="devicon-git-plain"></i></span>
-      <span title="Linux"><i class="devicon-linux-plain"></i></span>
-      <span title="FastAPI"><i class="fas fa-bolt"></i></span>
+<span title="FastAPI"><i class="fas fa-bolt"></i></span>
       <span title="REST APIs"><i class="fas fa-cloud"></i></span>
     </div>
   </section>
