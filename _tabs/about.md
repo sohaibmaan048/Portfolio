@@ -63,6 +63,11 @@ order: 1
     <span>REST APIs</span>
     <small>(API Development / HTTP)</small>
   </div>
+  <div class="skill-item fastapi">
+    <i class="fas fa-bolt"></i>
+    <span>FastAPI</span>
+    <small>(Python Backend Development)</small>
+  </div>
 </div>
 
 ## 🚀 The Journey So Far
