@@ -56,15 +56,6 @@ order: 1
   <div class="timeline-item">
     <div class="timeline-dot"></div>
     <div class="timeline-content">
-      <h3 class="milestone-title">UET Faisalabad 🎓</h3>
-      <p class="milestone-date">2025 - PRESENT</p>
-      <p>Advancing my engineering degree with a focus on high-performance computing and algorithmic efficiency at <strong>UET</strong>.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
       <h3 class="milestone-title">C++ 💻</h3>
       <p class="milestone-date">JUL 2026 - SEP 2026</p>
       <p>Learning <strong>C++</strong> independently, building on OOP concepts from C#, with a focus on data structures and core language fundamentals.</p>
@@ -94,6 +85,15 @@ order: 1
       <h3 class="milestone-title">Machine Learning Deep Dive 🤖</h3>
       <p class="milestone-date">SEP 2025 - FEB 2026</p>
       <p>Specializing in <strong>Predictive Modeling</strong>, using Scikit-Learn and Pandas to engineer features for intelligent insights.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+      <h3 class="milestone-title">UET Faisalabad 🎓</h3>
+      <p class="milestone-date">2025 - PRESENT</p>
+      <p>Advancing my engineering degree with a focus on high-performance computing and algorithmic efficiency at <strong>UET</strong>.</p>
     </div>
   </div>
 
