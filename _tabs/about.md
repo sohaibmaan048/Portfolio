@@ -13,8 +13,7 @@ order: 1
     <span class="about-kicker"><i class="fas fa-user"></i> ABOUT ME</span>
     <h1>Sohaib <span>Mehmood</span></h1>
     <h2>Computer Engineering Student</h2>
-    <p class="about-intro">I'm a Computer Engineering student at UET Lahore, Faisalabad Campus, interested in artificial intelligence, machine learning, software development, and problem solving.</p>
-    <p class="about-detail">I enjoy building practical projects, learning how intelligent systems work, and connecting software with real engineering problems. My current focus includes Data Structures and Algorithms, machine learning, backend development, and modern computing technologies.</p>
+    <p class="about-intro">I'm a Computer Engineering student at UET Lahore, Faisalabad Campus, with a strong interest in artificial intelligence, machine learning, and software development. I enjoy building practical projects, exploring new technologies, and solving engineering problems through code.</p>
     <section class="about-tech-strip" id="skills">
       <h3>My Tech Stack</h3>
       <div class="about-tech-icons">
