@@ -129,6 +129,17 @@ order: 1
 @media(max-width:760px){.dashboard-hero{grid-template-columns:1fr;padding:25px 5px 15px}.hero-art{height:175px;grid-row:1}.tech-icons{grid-template-columns:repeat(6,minmax(0,1fr))}.section-heading{align-items:flex-start}}
 @media(max-width:480px){.portfolio-dashboard{padding:13px;margin:0 -9px 22px;border-radius:15px}.display-title{font-size:2.15rem}.hero-art{height:150px}.laptop{transform:scale(.8) rotate(-8deg)}.tech-icons{gap:6px}.tech-icons span{height:42px;font-size:1.4rem}.timeline{padding-left:22px}.timeline-dot{left:-29px}.timeline-content{padding:14px}}
 @media(prefers-reduced-motion:reduce){.timeline-item.reveal-on-scroll{opacity:1;transform:none;transition:none}.action-primary,.action-secondary,.tech-icons span,.timeline-content{transition:none}}
+
+/* Preserve the original Home card dimensions */
+.portfolio-dashboard .timeline-content {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 17px 19px;
+}
+.portfolio-dashboard .tech-icons span {
+  box-sizing: border-box;
+  height: 46px;
+}
 </style>
 
 <script>
