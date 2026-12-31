@@ -6,258 +6,157 @@ order: 1
 ---
 
 <main class="portfolio-dashboard">
-<div class="dashboard-topline"><span class="dashboard-label">PORTFOLIO / OVERVIEW</span><span class="dashboard-status"><i></i> OPEN TO LEARNING</span></div>
-<div class="about-header dashboard-hero">
-  <h1 class="display-title"><span class="typewriter">Sohaib Maan</span></h1>
-  <p class="hero-subtitle">Exploring the Intersection of AI and Engineering</p>
-  <blockquote class="mission-statement">
-    "Dedicated to turning raw data into intelligent insights and building predictive models for real-world impact."
-  </blockquote>
-</div>
+  <header class="dashboard-nav">
+    <a class="brand-mark" href="/" aria-label="Home">&lt;/&gt;</a>
+    <nav aria-label="Portfolio navigation">
+      <a href="/">Home</a>
+      <a href="/_tabs/about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="/#projects">Projects</a>
+      <a href="/_tabs/contact">Contact</a>
+    </nav>
+    <a class="theme-mark" href="#" aria-label="Theme">☾</a>
+  </header>
 
-<div class="dashboard-stats">
-  <div class="stat-card"><span class="stat-number">12</span><span class="stat-label">TECHNOLOGIES</span><span class="stat-note">Current toolkit</span></div>
-  <div class="stat-card"><span class="stat-number">6</span><span class="stat-label">MILESTONES</span><span class="stat-note">Learning journey</span></div>
-  <div class="stat-card"><span class="stat-number">AI</span><span class="stat-label">CORE INTEREST</span><span class="stat-note">Engineering and intelligence</span></div>
-</div>
+  <section class="dashboard-hero">
+    <div class="hero-copy">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="display-title">Sohaib <span>Mehmood</span></h1>
+      <p class="hero-subtitle">Exploring the Intersection of AI and Engineering</p>
+      <p class="hero-role">Computer Engineering Student • Developer • Innovator</p>
+      <div class="hero-actions">
+        <a class="action-primary" href="/#projects">View My Work <span>→</span></a>
+        <a class="action-secondary" href="/_tabs/contact">Contact Me <span>✉</span></a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="laptop">
+        <div class="laptop-screen"><span>&lt;/&gt;</span></div>
+        <div class="laptop-base"></div>
+      </div>
+      <div class="circuit circuit-one"></div><div class="circuit circuit-two"></div>
+    </div>
+  </section>
 
-<section class="dashboard-section skills-section">
-<div class="section-heading"><span class="section-kicker">01 / TOOLKIT</span><span class="section-caption">Technologies I work with</span></div>
-## 🤖 Tech Stack & Tools
+  <section class="tech-strip" id="skills">
+    <h2>My Tech Stack</h2>
+    <div class="tech-icons">
+      <span title="C++"><i class="devicon-cplusplus-plain"></i></span>
+      <span title="C Sharp"><i class="devicon-csharp-plain"></i></span>
+      <span title="Python"><i class="devicon-python-plain"></i></span>
+      <span title="MySQL"><i class="devicon-mysql-plain"></i></span>
+      <span title="Machine Learning"><i class="fas fa-brain"></i></span>
+      <span title="Networking"><i class="fas fa-globe"></i></span>
+      <span title="HTML5"><i class="devicon-html5-plain"></i></span>
+      <span title="CSS3"><i class="devicon-css3-plain"></i></span>
+      <span title="Git"><i class="devicon-git-plain"></i></span>
+      <span title="Linux"><i class="devicon-linux-plain"></i></span>
+      <span title="FastAPI"><i class="fas fa-bolt"></i></span>
+      <span title="REST APIs"><i class="fas fa-cloud"></i></span>
+    </div>
+  </section>
+
+  <section class="dashboard-section journey-section" id="journey">
+    <div class="section-heading">
+      <div><span class="section-kicker">MY DEVELOPMENT</span><h2>🚀 The Journey So Far</h2></div>
+      <span class="section-caption">A record of what I have been learning</span>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">C++ 💻</h3><p class="milestone-date">SEP 2026 TO JAN 2027</p>
+        <p>Completed a structured <strong>C++</strong> course covering fundamental to intermediate concepts. Applying C++ programming to Data Structures and Algorithms, including sorting, searching, trees, hashing, and graphs, while developing problem-solving and algorithm analysis skills.</p>
+      </article></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">Networking 🌐</h3><p class="milestone-date">SEP 2026 TO JAN 2027</p>
+        <p>Exploring networking concepts and communication systems through Cisco technologies and practical lab work. Developing an understanding of network architecture and data communication.</p>
+      </article></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">C# (.NET Framework) 🌐</h3><p class="milestone-date">FEB 2026 TO JUNE 2026</p>
+        <p>Integrating ML models into functional web and desktop environments using <strong>.NET and C#</strong>.</p>
+      </article></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">MySQL &amp; Data Engineering 🗄️</h3><p class="milestone-date">FEB 2026 TO JUNE 2026</p>
+        <p>Managing relational data structures to ensure seamless data flow for production-grade <strong>ML pipelines</strong>.</p>
+      </article></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">Machine Learning Deep Dive 🤖</h3><p class="milestone-date">SEP 2025 TO FEB 2026</p>
+        <p>Specializing in <strong>Predictive Modeling</strong>, using Scikit-Learn and Pandas to engineer features for intelligent insights.</p>
+      </article></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><article class="timeline-content">
+        <h3 class="milestone-title">UET Faisalabad 🎓</h3><p class="milestone-date">2025 TO PRESENT</p>
+        <p>Advancing my engineering degree with a focus on high-performance computing and algorithmic efficiency at <strong>UET</strong>.</p>
+      </article></div>
+    </div>
+  </section>
+</main>
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
-<div class="skills-grid">
-  <div class="skill-item python">
-    <i class="fab fa-python"></i>
-    <span>Python</span>
-    <small>(Scikit-Learn, Pandas)</small>
-  </div>
-  <div class="skill-item machine-learning">
-    <i class="fas fa-brain"></i>
-    <span>Machine Learning</span>
-    <small>(Predictive Modeling / Scikit Learn)</small>
-  </div>
-  <div class="skill-item csharp">
-    <i class="fas fa-code"></i>
-    <span>C#</span>
-    <small>(.NET / OOP)</small>
-  </div>
-  <div class="skill-item cpp">
-    <i class="devicon-cplusplus-plain"></i>
-    <span>C++</span>
-    <small>(Data Structures &amp; Algorithms)</small>
-  </div>
-  <div class="skill-item sql">
-    <i class="fas fa-database"></i>
-    <span>MySQL</span>
-    <small>(Data Engineering)</small>
-  </div>
-  <div class="skill-item web">
-    <i class="fab fa-html5"></i>
-    <span>Web</span>
-    <small>(HTML5 / CSS3)</small>
-  </div>
-  <div class="skill-item js">
-    <i class="fab fa-js-square"></i>
-    <span>JavaScript</span>
-    <small>(ES6)</small>
-  </div>
-  <div class="skill-item react">
-    <i class="devicon-react-original"></i>
-    <span>React</span>
-    <small>(Frontend Development)</small>
-  </div>
-  <div class="skill-item github">
-    <i class="fab fa-github"></i>
-    <span>Git &amp; GitHub</span>
-    <small>(Version Control)</small>
-  </div>
-  <div class="skill-item api">
-    <i class="fas fa-plug"></i>
-    <span>REST APIs</span>
-    <small>(API Development / HTTP)</small>
-  </div>
-  <div class="skill-item fastapi">
-    <i class="fas fa-bolt"></i>
-    <span>FastAPI</span>
-    <small>(Python Backend Development)</small>
-  </div>
-  <div class="skill-item networking">
-    <i class="fas fa-network-wired"></i>
-    <span>Networking</span>
-    <small>(Cisco / Network Fundamentals)</small>
-  </div>
-</div>
-</section>
-
-<section class="dashboard-section journey-section">
-<div class="section-heading"><span class="section-kicker">02 / PROGRESS</span><span class="section-caption">A record of what I have been learning</span></div>
-## 🚀 The Journey So Far
-
-<div class="timeline">
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">C++ 💻</h3>
-      <p class="milestone-date">SEP 2026 - JAN 2027</p>
-      <p>Completed a structured <strong>C++</strong> course covering fundamental to intermediate concepts. Applying C++ programming to Data Structures and Algorithms, including sorting, searching, trees, hashing, and graphs, while developing problem-solving and algorithm analysis skills.</p>
-    </div>
-  </div>
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">Networking 🌐</h3>
-      <p class="milestone-date">SEP 2026 - JAN 2027</p>
-      <p>Exploring networking concepts and communication systems through Cisco technologies and practical lab work.\nDeveloping an understanding of network architecture and data communication.</p>
-    </div>
-  </div>
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">C# (.NET Framework) 🌐</h3>
-      <p class="milestone-date">FEB 2026 - JUNE 2026</p>
-      <p>Integrating ML models into functional web and desktop environments using <strong>.NET and C#</strong>.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">MySQL & Data Engineering 🗄️</h3>
-      <p class="milestone-date">FEB 2026 - JUNE 2026</p>
-      <p>Managing relational data structures to ensure seamless data flow for production-grade <strong>ML pipelines</strong>.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">Machine Learning Deep Dive 🤖</h3>
-      <p class="milestone-date">SEP 2025 - FEB 2026</p>
-      <p>Specializing in <strong>Predictive Modeling</strong>, using Scikit-Learn and Pandas to engineer features for intelligent insights.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <h3 class="milestone-title">UET Faisalabad 🎓</h3>
-      <p class="milestone-date">2025 - PRESENT</p>
-      <p>Advancing my engineering degree with a focus on high-performance computing and algorithmic efficiency at <strong>UET</strong>.</p>
-    </div>
-  </div>
-
-</div>
-
-</section>
-</main>
-
 <style>
-/* Dashboard visual system */
-.portfolio-dashboard {
-  --dash-bg: #0a1425;
-  --dash-panel: #101f35;
-  --dash-panel-soft: #132640;
-  --dash-line: rgba(96, 165, 250, .18);
-  --dash-blue: #60a5fa;
-  --dash-cyan: #22d3ee;
-  --dash-text: #e8f1ff;
-  --dash-muted: #9db0c9;
-  color: var(--dash-text);
-  background: radial-gradient(ellipse at 82% 0%, rgba(14, 116, 144, .18), transparent 36%), linear-gradient(145deg, #091323, #0b192d 58%, #0b1729);
-  border: 1px solid rgba(96,165,250,.13);
-  border-radius: 22px;
-  padding: clamp(18px, 3vw, 36px);
-  margin: -18px -12px 30px;
-  box-shadow: 0 22px 65px rgba(0,0,0,.18);
-}
-.portfolio-dashboard h2 { color: #eaf4ff; border-bottom: 0; margin: 12px 0 20px; font-weight: 800; }
-.portfolio-dashboard p { color: var(--dash-muted); }
-.dashboard-topline { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font: 700 .7rem 'JetBrains Mono',monospace; letter-spacing:1.4px; color:#8ca9cb; }
-.dashboard-status { color:#7ee7d1; letter-spacing:1px; }
-.dashboard-status i { display:inline-block; width:7px; height:7px; border-radius:50%; background:#34d399; box-shadow:0 0 12px #34d399; margin-right:8px; }
-.dashboard-hero { position:relative; overflow:hidden; padding:clamp(25px,4vw,48px); border:1px solid var(--dash-line); border-radius:19px; background:linear-gradient(115deg,rgba(20,43,72,.98),rgba(14,35,59,.92)); box-shadow:inset 0 1px rgba(255,255,255,.04); margin:0 0 18px; }
-.dashboard-hero:after { content:""; position:absolute; width:260px; height:260px; right:-85px; top:-130px; border-radius:50%; border:1px solid rgba(34,211,238,.2); box-shadow:0 0 0 28px rgba(34,211,238,.025),0 0 0 58px rgba(96,165,250,.025); pointer-events:none; }
-.display-title { font-size:clamp(2.3rem,5vw,3.6rem); font-weight:900; margin:0 0 10px; letter-spacing:-1.5px; }
-.typewriter { display:inline-block; max-width:11ch; overflow:hidden; white-space:nowrap; vertical-align:bottom; border-right:3px solid var(--dash-cyan); background:linear-gradient(90deg,#93c5fd,#22d3ee); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent; color:transparent; animation:typing 6s steps(11,end) infinite,blink-caret .75s step-end infinite; }
-@keyframes typing { 0%,8%{width:0} 45%,55%{width:11ch} 92%,100%{width:0} }
-@keyframes blink-caret { 50%{border-color:transparent} }
-.hero-subtitle { color:#67d8ef; font:700 .78rem 'JetBrains Mono',monospace; letter-spacing:1.4px; text-transform:uppercase; margin:0 0 22px; }
-.mission-statement { max-width:720px; border-left:3px solid var(--dash-cyan)!important; background:rgba(34,211,238,.06)!important; border-radius:0 10px 10px 0!important; padding:15px 18px!important; color:#c4d7ed!important; margin:0!important; }
-.dashboard-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:14px 0 28px; }
-.stat-card { background:linear-gradient(145deg,#12243b,#0e1d31); border:1px solid var(--dash-line); border-radius:15px; padding:18px 20px; min-height:112px; display:flex; flex-direction:column; justify-content:center; }
-.stat-number { font-size:2rem; line-height:1.1; font-weight:850; color:#7dd3fc; }
-.stat-label { margin-top:8px; color:#d9e9fb; font:700 .68rem 'JetBrains Mono',monospace; letter-spacing:1px; }
-.stat-note { color:#829bb8; font-size:.78rem; margin-top:3px; }
-.dashboard-section { background:rgba(13,29,49,.7); border:1px solid rgba(96,165,250,.13); border-radius:18px; padding:clamp(18px,2.6vw,28px); margin:18px 0; }
-.section-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
-.section-kicker { color:#67d8ef; font:700 .7rem 'JetBrains Mono',monospace; letter-spacing:1.3px; }
-.section-caption { color:#8098b5; font-size:.78rem; }
-.skills-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); gap:13px; margin-top:20px; }
-.skill-item { min-height:125px; display:flex; flex-direction:column; align-items:center; justify-content:center; background:linear-gradient(145deg,#142943,#102137)!important; border:1px solid rgba(96,165,250,.17)!important; border-radius:13px; padding:17px 12px; text-align:center; transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease!important; }
-.skill-item:hover { border-color:#22d3ee!important; transform:translateY(-6px)!important; box-shadow:0 12px 26px rgba(8,145,178,.13); }
-.skill-item i { display:block; color:#67c8f2; font-size:1.9rem; margin-bottom:10px; }
-.skill-item span { color:#e4efff; font-weight:750; font-size:.92rem; }
-.skill-item small { color:#8da7c4; font-size:.7rem; margin-top:5px; }
-.timeline { position:relative; padding-left:30px; border-left:2px solid rgba(96,165,250,.25); margin:25px 0 4px 8px; }
-.timeline-item { position:relative; display:block; margin-bottom:20px; }
-.timeline-dot { position:absolute; left:-37px; top:22px; width:12px; height:12px; background:#60a5fa; border-radius:50%; z-index:2; border:2px solid #0b192d; transition:all .3s ease; }
-.timeline-content { display:block; background:linear-gradient(145deg,#142943,#102137)!important; border:1px solid rgba(96,165,250,.15)!important; padding:19px 21px; border-radius:14px; margin-left:7px; transition:transform .35s ease,background .3s ease,border-color .3s ease!important; cursor:default; }
-.timeline-item:hover .timeline-content { background:linear-gradient(145deg,#183451,#122943)!important; border-color:#22d3ee!important; transform:translateX(9px)!important; }
-.timeline-item:hover .timeline-dot { transform:scale(1.45); background:#22d3ee; box-shadow:0 0 13px #22d3ee; }
-.milestone-title { color:#e6f2ff!important; font-size:1.12rem!important; font-weight:750; margin:0 0 5px!important; }
-.milestone-date { color:#67d8ef!important; font:700 .7rem 'JetBrains Mono',monospace; letter-spacing:.8px; margin:0 0 10px!important; display:inline-block; }
-.timeline-content p { color:#9fb3cb; opacity:1; font-size:.9rem; line-height:1.65; margin:0; }
-.about-header .hero-subtitle,.about-header .mission-statement { opacity:0; animation:aboutFadeUp .8s ease forwards; }
-.about-header .hero-subtitle { animation-delay:.2s; }
-.about-header .mission-statement { animation-delay:.4s; }
-@keyframes aboutFadeUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
-.skill-item.reveal-on-scroll,.timeline-item.reveal-on-scroll { opacity:0; transform:translateY(22px); transition:opacity .6s ease,transform .6s ease; transition-delay:var(--reveal-delay,0ms); }
-.skill-item.reveal-on-scroll.is-visible,.timeline-item.reveal-on-scroll.is-visible { opacity:1; transform:translateY(0); }
-@media(max-width:600px) { .portfolio-dashboard{padding:15px;margin:0 -9px 24px;border-radius:15px}.dashboard-stats{grid-template-columns:1fr;gap:9px}.stat-card{min-height:85px}.dashboard-topline{font-size:.61rem}.section-caption{width:100%}.timeline{padding-left:23px}.timeline-dot{left:-30px}.timeline-content{padding:16px} }
-@media(prefers-reduced-motion:reduce) { .about-header .hero-subtitle,.about-header .mission-statement{opacity:1;animation:none;transform:none}.skill-item.reveal-on-scroll,.timeline-item.reveal-on-scroll{opacity:1;transform:none;transition:none}.typewriter{animation:none;width:11ch;border:0} }
+.portfolio-dashboard{--bg:#061326;--panel:#071a2f;--line:rgba(56,189,248,.38);--blue:#3b82f6;--cyan:#06b6d4;--text:#edf7ff;--muted:#a9bdd3;color:var(--text);background:radial-gradient(ellipse at 83% 20%,rgba(0,112,255,.16),transparent 34%),linear-gradient(135deg,#061326,#071a2f 62%,#061326);border:1px solid rgba(59,130,246,.35);border-radius:23px;padding:clamp(16px,2.5vw,30px);margin:0 -12px 30px;box-shadow:0 20px 60px rgba(0,0,0,.28);overflow:hidden}
+.dashboard-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 4px 20px;border-bottom:1px solid rgba(56,189,248,.12)}
+.brand-mark{font-size:1.8rem;font-weight:800;color:#eaf7ff;text-decoration:none;letter-spacing:-2px}
+.dashboard-nav nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,27px);flex-wrap:wrap}
+.dashboard-nav nav a{font-size:.78rem;color:#d4e5f8;text-decoration:none;transition:color .2s}
+.dashboard-nav nav a:hover{color:#38bdf8}
+.theme-mark{border:1px solid var(--line);border-radius:9px;padding:7px 11px;color:#b9eaff;text-decoration:none}
+.dashboard-hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:270px;padding:35px 12px 28px;position:relative}
+.hero-copy{position:relative;z-index:2}
+.hero-greeting{font-size:1.15rem;color:#e8f4ff;margin:0 0 2px}
+.display-title{font-size:clamp(2.1rem,4vw,3.15rem);font-weight:850;letter-spacing:-1.6px;line-height:1.12;margin:0 0 8px;color:#f2f8ff}
+.display-title span{color:#219cf4;text-shadow:0 0 22px rgba(33,156,244,.3)}
+.hero-subtitle{font-size:1rem;color:#e1efff;margin:0 0 8px}
+.hero-role{font-size:.83rem;color:#b4c9df;margin:0 0 22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.action-primary,.action-secondary{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border-radius:22px;font-size:.78rem;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.action-primary{background:linear-gradient(100deg,#1687f5,#06b6d4);color:white!important;box-shadow:0 5px 20px rgba(0,132,255,.25)}
+.action-secondary{border:1px solid rgba(56,189,248,.55);color:#e3f5ff!important}
+.action-primary:hover,.action-secondary:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,160,255,.22)}
+.hero-art{height:230px;position:relative;display:flex;align-items:center;justify-content:center;perspective:700px}
+.orbit{position:absolute;width:85%;height:105px;border:2px solid rgba(0,153,255,.65);border-radius:50%;transform:rotate(-17deg);filter:drop-shadow(0 0 8px #078bff)}
+.orbit-two{width:75%;height:75px;transform:rotate(18deg);border-color:rgba(34,211,238,.32)}
+.laptop{position:relative;width:210px;height:145px;transform:rotate(-8deg);z-index:1;filter:drop-shadow(0 0 15px rgba(0,140,255,.45))}
+.laptop-screen{position:absolute;left:24px;top:0;width:162px;height:112px;background:linear-gradient(145deg,#07182d,#0a2440);border:3px solid #168cf2;border-radius:9px 9px 4px 4px;transform:skewY(-7deg);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 25px rgba(0,132,255,.13)}
+.laptop-screen span{font-size:2.5rem;font-weight:700;color:#42baff;text-shadow:0 0 15px #168cf2}
+.laptop-base{position:absolute;bottom:8px;left:0;width:210px;height:25px;background:linear-gradient(180deg,#183b5d,#07172a);border:2px solid #168cf2;transform:skewX(-35deg);border-radius:2px 2px 12px 7px}
+.circuit{position:absolute;width:90px;height:50px;border-top:1px solid rgba(0,153,255,.4);border-right:1px solid rgba(0,153,255,.4);right:0;top:28px;transform:skewY(-28deg)}
+.circuit-two{left:0;right:auto;top:auto;bottom:28px;transform:rotate(180deg) skewY(-28deg)}
+.tech-strip{border:1px solid rgba(56,189,248,.3);border-radius:15px;background:rgba(3,17,34,.7);padding:12px 14px 14px;margin:0 0 26px;box-shadow:inset 0 0 25px rgba(0,120,255,.04)}
+.tech-strip h2{font-size:.95rem;font-weight:700;color:#e7f3ff;margin:0 0 10px;border:0}
+.tech-icons{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+.tech-icons span{height:46px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(96,165,250,.16);border-radius:8px;background:linear-gradient(145deg,#0d2540,#081a30);font-size:1.65rem;color:#36aaf4;transition:transform .25s,border-color .25s,box-shadow .25s}
+.tech-icons span:hover{transform:translateY(-4px);border-color:#22d3ee;box-shadow:0 0 14px rgba(34,211,238,.18)}
+.tech-icons span:nth-child(2n){color:#a78bfa}.tech-icons span:nth-child(3n){color:#38bdf8}.tech-icons span:nth-child(5n){color:#22d3ee}
+.dashboard-section{background:rgba(5,21,39,.62);border:1px solid rgba(56,189,248,.23);border-radius:17px;padding:clamp(18px,2.5vw,28px);margin:22px 0}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.section-kicker{font:700 .68rem 'JetBrains Mono',monospace;letter-spacing:1.3px;color:#38bdf8}
+.section-heading h2{font-size:1.45rem;font-weight:800;color:#eaf5ff;margin:5px 0 0;border:0}
+.section-caption{font-size:.78rem;color:#91aac5}
+.timeline{position:relative;padding-left:27px;margin:8px 0 0 8px;border-left:2px solid rgba(59,130,246,.36)}
+.timeline-item{position:relative;margin:0 0 15px}
+.timeline-dot{position:absolute;left:-34px;top:22px;width:12px;height:12px;background:#38bdf8;border:2px solid #07182b;border-radius:50%;box-shadow:0 0 12px rgba(56,189,248,.65);transition:transform .3s}
+.timeline-content{background:linear-gradient(120deg,rgba(13,39,66,.95),rgba(8,27,48,.95));border:1px solid rgba(56,189,248,.2);border-radius:12px;padding:17px 19px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.timeline-item:hover .timeline-content{transform:translateX(8px);border-color:#22b8ed;box-shadow:0 8px 24px rgba(0,120,200,.12)}
+.timeline-item:hover .timeline-dot{transform:scale(1.4)}
+.milestone-title{font-size:1.05rem;font-weight:750;color:#e5f3ff;margin:0 0 5px}
+.milestone-date{font:700 .68rem 'JetBrains Mono',monospace;letter-spacing:.8px;color:#38bdf8;margin:0 0 9px}
+.timeline-content p:last-child{font-size:.88rem;line-height:1.65;color:#a9bfd6;margin:0}
+.timeline-content strong{color:#e1f2ff}
+.timeline-item.reveal-on-scroll{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.timeline-item.reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.dashboard-nav{flex-wrap:wrap}.dashboard-nav nav{order:3;width:100%;justify-content:flex-start;gap:15px}.dashboard-hero{grid-template-columns:1fr;padding:25px 5px 15px}.hero-art{height:175px;grid-row:1}.tech-icons{grid-template-columns:repeat(6,minmax(0,1fr))}.section-heading{align-items:flex-start}}
+@media(max-width:480px){.portfolio-dashboard{padding:13px;margin:0 -9px 22px;border-radius:15px}.display-title{font-size:2.15rem}.hero-art{height:150px}.laptop{transform:scale(.8) rotate(-8deg)}.dashboard-nav nav a{font-size:.72rem}.tech-icons{gap:6px}.tech-icons span{height:42px;font-size:1.4rem}.timeline{padding-left:22px}.timeline-dot{left:-29px}.timeline-content{padding:14px}}
+@media(prefers-reduced-motion:reduce){.timeline-item.reveal-on-scroll{opacity:1;transform:none;transition:none}.action-primary,.action-secondary,.tech-icons span,.timeline-content{transition:none}}
 </style>
 
-
 <script>
-(function () {
-  const page = document.querySelector(".about-header");
-  const skills = document.querySelectorAll(".skills-grid .skill-item");
-  const milestones = document.querySelectorAll(".timeline .timeline-item");
-
-  if (!page) return;
-
-  const revealItems = [...skills, ...milestones];
-
-  revealItems.forEach((item, index) => {
-    item.classList.add("reveal-on-scroll");
-
-    if (skills.length && item.closest(".skills-grid")) {
-      item.style.setProperty("--reveal-delay", (index % skills.length) * 75 + "ms");
-    } else {
-      const timelineIndex = [...milestones].indexOf(item);
-      item.style.setProperty("--reveal-delay", (timelineIndex % 3) * 100 + "ms");
-    }
-  });
-
-  if (!("IntersectionObserver" in window)) {
-    revealItems.forEach(item => item.classList.add("is-visible"));
-    return;
-  }
-
-  const observer = new IntersectionObserver((entries, currentObserver) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        currentObserver.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.12,
-    rootMargin: "0px 0px -35px 0px"
-  });
-
-  revealItems.forEach(item => observer.observe(item));
+(function(){
+ const items=[...document.querySelectorAll(".timeline-item")];
+ items.forEach((item,index)=>{item.classList.add("reveal-on-scroll");item.style.transitionDelay=(index%3)*90+"ms";});
+ if(!("IntersectionObserver" in window)){items.forEach(item=>item.classList.add("is-visible"));return;}
+ const observer=new IntersectionObserver((entries,obs)=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");obs.unobserve(entry.target);}}),{threshold:.12});
+ items.forEach(item=>observer.observe(item));
 })();
 </script>
