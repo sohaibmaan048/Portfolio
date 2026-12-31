@@ -31,7 +31,7 @@ order: 1
   <div class="skill-item cpp">
     <i class="devicon-cplusplus-plain"></i>
     <span>C++</span>
-    <small>(OOP / Data Structures &amp; Algorithms)</small>
+    <small>(Data Structures &amp; Algorithms)</small>
   </div>
   <div class="skill-item sql">
     <i class="fas fa-database"></i>
