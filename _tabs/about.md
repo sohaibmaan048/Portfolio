@@ -23,6 +23,11 @@ order: 1
     <span>Python</span>
     <small>(Scikit-Learn, Pandas)</small>
   </div>
+  <div class="skill-item machine-learning">
+    <i class="fas fa-brain"></i>
+    <span>Machine Learning</span>
+    <small>(Predictive Modeling / Scikit Learn)</small>
+  </div>
   <div class="skill-item csharp">
     <i class="fas fa-code"></i>
     <span>C#</span>
