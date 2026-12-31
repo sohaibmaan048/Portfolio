@@ -73,6 +73,11 @@ order: 1
     <span>FastAPI</span>
     <small>(Python Backend Development)</small>
   </div>
+  <div class="skill-item networking">
+    <i class="fas fa-network-wired"></i>
+    <span>Networking</span>
+    <small>(Cisco / Network Fundamentals)</small>
+  </div>
 </div>
 
 ## 🚀 The Journey So Far
