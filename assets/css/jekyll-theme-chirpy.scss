@@ -1,0 +1,96 @@
+---
+---
+
+/* Site wide black and electric blue theme */
+:root,
+html[data-mode="dark"] {
+  color-scheme: dark;
+  --main-bg: #050505;
+  --mask-bg: #050505;
+  --main-border-color: #262626;
+  --text-color: #e5e7eb;
+  --heading-color: #ffffff;
+  --link-color: #60a5fa;
+  --link-underline-color: rgba(96, 165, 250, .35);
+  --button-bg: #111111;
+  --card-bg: #111111;
+  --sidebar-bg: #080808;
+  --topbar-bg: #080808;
+  --footer-bg: #080808;
+  --toc-highlight: #3b82f6;
+}
+
+html[data-mode="dark"] body,
+html[data-mode="dark"] #main-wrapper,
+html[data-mode="dark"] #main,
+html[data-mode="dark"] #post-list,
+html[data-mode="dark"] .content {
+  background-color: #050505;
+  color: #e5e7eb;
+}
+
+html[data-mode="dark"] #sidebar,
+html[data-mode="dark"] #topbar,
+html[data-mode="dark"] #panel-wrapper,
+html[data-mode="dark"] .card,
+html[data-mode="dark"] .access,
+html[data-mode="dark"] .post-preview {
+  background-color: #0b0b0b;
+  border-color: #262626;
+}
+
+html[data-mode="dark"] h1,
+html[data-mode="dark"] h2,
+html[data-mode="dark"] h3,
+html[data-mode="dark"] h4,
+html[data-mode="dark"] h5,
+html[data-mode="dark"] h6 {
+  color: #ffffff;
+}
+
+html[data-mode="dark"] a {
+  color: #60a5fa;
+}
+
+html[data-mode="dark"] a:hover {
+  color: #06b6d4;
+}
+
+html[data-mode="dark"] code,
+html[data-mode="dark"] pre,
+html[data-mode="dark"] blockquote {
+  background-color: #101010;
+  border-color: #262626;
+}
+
+html[data-mode="dark"] hr {
+  border-color: #262626;
+}
+
+/* Keep existing blog styling aligned with the site palette */
+.post h2,
+.post ul li::before,
+.post ul li:hover,
+.post strong {
+  color: #60a5fa !important;
+}
+
+.post h2 {
+  border-bottom-color: rgba(59, 130, 246, .25) !important;
+}
+
+.post strong {
+  background: rgba(59, 130, 246, .10) !important;
+}
+
+.post img {
+  border-color: rgba(59, 130, 246, .2) !important;
+}
+
+.post img:hover {
+  border-color: #3b82f6 !important;
+}
+
+.post hr {
+  background: linear-gradient(to right, transparent, #3b82f6, transparent) !important;
+}
