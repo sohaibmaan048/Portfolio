@@ -63,3 +63,18 @@
   border: none !important;
   margin: 3rem 0 !important;
 }
+
+
+/* Hide the right hand sidebar panels site wide */
+#panel-wrapper,
+#right-panel,
+aside#panel-wrapper {
+  display: none !important;
+}
+
+/* Let the main content use the space freed by the right sidebar */
+#main-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 1 1 100% !important;
+}
