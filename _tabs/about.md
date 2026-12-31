@@ -58,6 +58,11 @@ order: 1
     <span>Git &amp; GitHub</span>
     <small>(Version Control)</small>
   </div>
+  <div class="skill-item api">
+    <i class="fas fa-plug"></i>
+    <span>REST APIs</span>
+    <small>(API Development / HTTP)</small>
+  </div>
 </div>
 
 ## 🚀 The Journey So Far
