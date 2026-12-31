@@ -31,7 +31,7 @@ order: 1
   <div class="skill-item cpp">
     <i class="devicon-cplusplus-plain"></i>
     <span>C++</span>
-    <small>(System Programming / OOP)</small>
+    <small>(OOP / Data Structures &amp; Algorithms)</small>
   </div>
   <div class="skill-item sql">
     <i class="fas fa-database"></i>
@@ -57,8 +57,8 @@ order: 1
     <div class="timeline-dot"></div>
     <div class="timeline-content">
       <h3 class="milestone-title">C++ 💻</h3>
-      <p class="milestone-date">JUL 2026 - SEP 2026</p>
-      <p>Learning <strong>C++</strong> independently, building on OOP concepts from C#, with a focus on data structures and core language fundamentals.</p>
+      <p class="milestone-date">SEP 2026 - JAN 2027</p>
+      <p>Completed a structured <strong>C++</strong> course covering fundamental to intermediate concepts. Applying C++ programming to Data Structures and Algorithms, including sorting, searching, trees, hashing, and graphs, while developing problem-solving and algorithm analysis skills.</p>
     </div>
   </div>
   <div class="timeline-item">
