@@ -297,4 +297,111 @@ header.d-flex.justify-content-between,
   .milestone-date { color: #4f46e5 !important; font-weight: bold; font-size: 0.8rem; margin-bottom: 10px; display: inline-block; }
   
   .timeline-content p { color: inherit; opacity: 0.8; font-size: 0.95rem; line-height: 1.6; margin: 0; }
+
+  /* --- Entrance and scroll reveal animations --- */
+  .about-header .hero-subtitle,
+  .about-header .mission-statement {
+    opacity: 0;
+    animation: aboutFadeUp 0.8s ease forwards;
+  }
+
+  .about-header .hero-subtitle {
+    animation-delay: 0.25s;
+  }
+
+  .about-header .mission-statement {
+    animation-delay: 0.45s;
+  }
+
+  @keyframes aboutFadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .skill-item.reveal-on-scroll,
+  .timeline-item.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.65s ease,
+      transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .skill-item.reveal-on-scroll.is-visible,
+  .timeline-item.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-header .hero-subtitle,
+    .about-header .mission-statement {
+      opacity: 1;
+      animation: none;
+      transform: none;
+    }
+
+    .skill-item.reveal-on-scroll,
+    .timeline-item.reveal-on-scroll {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .typewriter {
+      animation: none;
+      width: 11ch;
+      border-right: 0;
+    }
+  }
 </style>
+
+
+<script>
+(function () {
+  const page = document.querySelector(".about-header");
+  const skills = document.querySelectorAll(".skills-grid .skill-item");
+  const milestones = document.querySelectorAll(".timeline .timeline-item");
+
+  if (!page) return;
+
+  const revealItems = [...skills, ...milestones];
+
+  revealItems.forEach((item, index) => {
+    item.classList.add("reveal-on-scroll");
+
+    if (skills.length && item.closest(".skills-grid")) {
+      item.style.setProperty("--reveal-delay", (index % skills.length) * 75 + "ms");
+    } else {
+      const timelineIndex = [...milestones].indexOf(item);
+      item.style.setProperty("--reveal-delay", (timelineIndex % 3) * 100 + "ms");
+    }
+  });
+
+  if (!("IntersectionObserver" in window)) {
+    revealItems.forEach(item => item.classList.add("is-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: "0px 0px -35px 0px"
+  });
+
+  revealItems.forEach(item => observer.observe(item));
+})();
+</script>
