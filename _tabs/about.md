@@ -7,7 +7,7 @@ order: 1
 
 <section class="about-profile-card">
   <div class="about-portrait-wrap">
-    <img class="about-portrait" src="{{ '/assets/img/profile-cutout.webp' | relative_url }}" alt="Portrait of Sohaib Mehmood" width="320" height="440">
+    <img class="about-portrait" src="{{ '/assets/img/profile-cutout.png' | relative_url }}" alt="Portrait of Sohaib Mehmood" width="320" height="440">
   </div>
   <div class="about-profile-copy">
     <span class="about-kicker"><i class="fas fa-user"></i> ABOUT ME</span>
