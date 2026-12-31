@@ -165,4 +165,16 @@ I’m always happy to connect! Feel free to reach out through any of the platfor
     text-transform: uppercase;
     letter-spacing: 0.5px;
   }
+
+/* Preserve the original Contact card dimensions */
+.contact-card {
+  display: block;
+  width: 100%;
+}
+.contact-card .card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 20px !important;
+  border-radius: 12px !important;
+}
 </style>
