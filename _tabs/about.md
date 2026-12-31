@@ -53,6 +53,11 @@ order: 1
     <span>React</span>
     <small>(Frontend Development)</small>
   </div>
+  <div class="skill-item github">
+    <i class="fab fa-github"></i>
+    <span>Git &amp; GitHub</span>
+    <small>(Version Control)</small>
+  </div>
 </div>
 
 ## 🚀 The Journey So Far
